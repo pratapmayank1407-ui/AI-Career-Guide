@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AI Career Guide — Professional MCA Final-Year Project
 
 A polished Django web application for technology career discovery. It combines a rule-based career recommendation engine with interactive assessments, career profiles, learning roadmaps and a lightweight career assistant.
@@ -46,3 +47,7 @@ Then visit http://127.0.0.1:8000/
 
 ## Deployment
 The Django backend is suitable for a Python host such as Render. Netlify can be used for a separate frontend/static deployment if the application is later split into frontend and backend services. For the complete Django app, use the included `render.yaml`.
+=======
+# AI-Career-Guide
+I-powered career guidance and interview preparation platform
+>>>>>>> 2740320fd88e36b028cf7c8fe223cea4dfea342b
