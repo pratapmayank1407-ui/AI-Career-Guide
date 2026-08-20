@@ -1,0 +1,5 @@
+# Netlify cannot run the full Django server directly.
+# Deploy this Django backend on Render/Railway/Fly.io.
+# Netlify can host a separate static frontend if you split the UI from Django.
+[build]
+  publish = "static-site"
